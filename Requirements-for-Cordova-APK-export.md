@@ -4,4 +4,3 @@
 * SplashScreen: `ionic cordova plugin add cordova-plugin-splashscreen`
 * Ionic WebView: `ionic cordova plugin add cordova-plugin-ionic-webview`
 * Ionic Keyboard: `ionic cordova plugin add cordova-plugin-ionic-keyboard`
-* QR-Scanner: `ionic cordova plugin add cordova-plugin-qrscanner`
